@@ -15,7 +15,7 @@ dependencies = [
     "langchain-core>=1.5.3",
     "langchain-openai>=1.4.1",
     "langchain-text-splitters>=1.1.2",
-    "notebook",
+    "ipykernel",          # notebook kernel for VS Code / Cursor (no Jupyter UI)
     "langchain-tavily",
     "wikipedia",
     "trustcall",

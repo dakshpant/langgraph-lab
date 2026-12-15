@@ -6,7 +6,7 @@ Learning workspace for LangChain Academy "Introduction to LangGraph". The offici
 ## Setup and commands
 - Python 3.13, managed with **uv**. Install: `uv sync`. Add deps: `uv add <pkg>` (never `pip install`).
 - Sanity check: `uv run python scripts/check_setup.py`
-- Notebooks: `uv run jupyter notebook`
+- Notebooks: run in VS Code / Cursor with the `.venv` kernel. Jupyter UI is intentionally not installed (disk space); don't add it.
 - Studio graphs: `cd studio/module-N && uv run langgraph dev`
 
 ## Conventions

@@ -23,9 +23,9 @@ git init && git add -A && git commit -m "Initial setup"   # .env is gitignored
 ```
 
 ## Daily workflow
-```bash
-uv run jupyter notebook                   # or open the folder in VS Code / Cursor and pick .venv
-```
+Open the `langgraph-lab` folder in VS Code or Cursor, open a notebook, and pick
+**Select Kernel → `.venv` (Python 3.13)**. (No Jupyter UI is installed, to save disk space;
+only `ipykernel` is.)
 - Open the course notebook in `../langchain-academy/module-N/` side by side.
 - Retype it in `notebooks/module-N/`; don't copy-paste.
 - In each notebook, replace the course's setup and model cells with:
